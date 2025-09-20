@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hola, soy Juanjo
 
-<!--
-**realjuanjoc/REALJUANJOC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)**, comenzando mi camino en el mundo de la programación.  
+💻 Interesado en **Java, JavaScript, Python**, así como en **bases de datos, cloud computing e IT**.  
 
-Here are some ideas to get you started:
+🌱 Actualmente aprendiendo, experimentando y compartiendo mis avances.  
+🌍 Idiomas: Español (nativo), Catalán (avanzado), Inglés (medio-bajo) y empezando con Alemán.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ✨ Un poco más sobre mí
+- 🚀 Motivado por crecer y aportar valor a través de la tecnología.  
+- 📬 Puedes contactarme en: **realjuanjoc@gmail.com**  
+- 🐕 Amante de los animales (soñando con un Akita).  
+- 🏃 Me gusta mantenerme activo: correr, bici y gimnasio.  
+
+---
+
+⭐ Siempre abierto a aprender y colaborar en proyectos que me reten y me hagan mejorar.  
