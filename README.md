@@ -4,7 +4,7 @@
 💻 Interesado en **Java, JavaScript, Python**, así como en **bases de datos, cloud computing e IT**.  
 
 🌱 Actualmente aprendiendo, experimentando y compartiendo mis avances.  
-🌍 Idiomas: Español (nativo), Catalán (avanzado), Inglés (medio-bajo) y empezando con Alemán.  
+🌍 Idiomas: Español (nativo), Catalá (avanzado), English (medio-bajo) y empezando con Alemán.  
 
 ---
 
