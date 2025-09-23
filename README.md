@@ -11,7 +11,7 @@
 ## ✨ Un poco más sobre mí
 - 🚀 Motivado por crecer y aportar valor a través de la tecnología.  
 - 📬 Puedes contactarme en: **realjuanjoc@gmail.com**  
-- 🐕 Amante de los animales (soñando con un Akita).  
+- 🐕 Amante de los animales. 
 - 🏃 Me gusta mantenerme activo: correr, bici y gimnasio.  
 
 ---
